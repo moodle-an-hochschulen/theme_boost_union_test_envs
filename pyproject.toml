@@ -59,7 +59,7 @@ mkdocstrings  = { version = "^0.18.0", optional = true}
 mkdocs-material-extensions  = { version = "^1.0.3", optional = true}
 mkdocs-autorefs = {version = "^0.3.1", optional = true}
 mike = { version="^1.1.2", optional=true}
-setuptools = {version="^68.0", optional = true}
+setuptools = {version=">=68,<85", optional = true}
 pkginfo = {version="^1.9", optional = true}
 virtualenv = {version="^20.0", optional = true}
 
